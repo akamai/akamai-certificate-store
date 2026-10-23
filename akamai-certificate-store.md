@@ -1,6 +1,6 @@
 # Akamai's Certificate Store
 
-There are 109 entries. Links below point to the full certificate
+There are 108 entries. Links below point to the full certificate
 on https://crt.sh
 
 - Name: [C=BE, O=GlobalSign nv-sa, CN=GlobalSign Root E46 [CBB9C4...]](https://crt.sh?q=CBB9C44D84B8043E1050EA31A69F514955D7BFD2E2C6B49301019AD61D9F5058)
@@ -157,11 +157,6 @@ on https://crt.sh
   - Fingerprint 89:DF:74:FE:5C:F4:0F:4A:80:F9:E3:37:7D:54:DA:91:E1:01:31:8E
   - Serial: C27E43044E473F19
   - Expires: Dec 30 11:30:18 2029 GMT
-
-- Name: [C=IN, OU=emSign PKI, O=eMudhra Technologies Limited, CN=emSign ECC Root CA - G3 [86A1EC...]](https://crt.sh?q=86A1ECBA089C4A8D3BBE2734C612BA341D813E043CF9E8A862CD5C57A36BBE6B)
-  - Fingerprint 30:43:FA:4F:F2:57:DC:A0:C3:80:EE:2E:58:EA:78:B2:3F:E6:BB:C1
-  - Serial: 3CF607A968700EDA8B84
-  - Expires: Feb 18 18:30:00 2043 GMT
 
 - Name: [C=IN, OU=emSign PKI, O=eMudhra Technologies Limited, CN=emSign Root CA - G1 [40F6AF...]](https://crt.sh?q=40F6AF0346A99AA1CD1D555A4E9CCE62C7F9634603EE406615833DC8C8D00367)
   - Fingerprint 8A:C7:AD:8F:73:AC:4E:C1:B5:75:4D:A5:40:F4:FC:CF:7C:B5:8E:8C
