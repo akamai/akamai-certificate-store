@@ -1,6 +1,6 @@
 # Akamai's Certificate Store
 
-There are 108 entries. Links below point to the full certificate
+There are 89 entries. Links below point to the full certificate
 on https://crt.sh
 
 - Name: [C=BE, O=GlobalSign nv-sa, CN=GlobalSign Root E46 [CBB9C4...]](https://crt.sh?q=CBB9C44D84B8043E1050EA31A69F514955D7BFD2E2C6B49301019AD61D9F5058)
@@ -18,11 +18,6 @@ on https://crt.sh
   - Serial: 040000000001154B5AC394
   - Expires: Jan 28 12:00:00 2028 GMT
 
-- Name: [C=BM, O=QuoVadis Limited, CN=QuoVadis Root CA 1 G3 [8A866F...]](https://crt.sh?q=8A866FD1B276B57E578E921C65828A2BED58E9F2F288054134B7F1F4BFC9CC74)
-  - Fingerprint 1B:8E:EA:57:96:29:1A:C9:39:EA:B8:0A:81:1A:73:73:C0:93:79:67
-  - Serial: 78585F2EAD2C194BE3370735341328B596D46593
-  - Expires: Jan 12 17:27:44 2042 GMT
-
 - Name: [C=BM, O=QuoVadis Limited, CN=QuoVadis Root CA 2 G3 [8FE4FB...]](https://crt.sh?q=8FE4FB0AF93A4D0D67DB0BEBB23E37C71BF325DCBCDD240EA04DAF58B47E1840)
   - Fingerprint 09:3C:61:F3:8B:8B:DC:7D:55:DF:75:38:02:05:00:E1:25:F5:C8:36
   - Serial: 445734245B81899B35F2CEB82B3B5BA726F07528
@@ -38,20 +33,10 @@ on https://crt.sh
   - Serial: 2EF59B0228A7DB7AFFD5A3A9EEBD03A0CF126A1D
   - Expires: Jan 12 20:26:32 2042 GMT
 
-- Name: [C=BM, O=QuoVadis Limited, CN=QuoVadis Root CA 3 [18F1FC...]](https://crt.sh?q=18F1FC7F205DF8ADDDEB7FE007DD57E3AF375A9C4D8D73546BF4F1FED1E18D35)
-  - Fingerprint 1F:49:14:F7:D8:74:95:1D:DD:AE:02:C0:BE:FD:3A:2D:82:75:51:85
-  - Serial: 05C6
-  - Expires: Nov 24 19:06:44 2031 GMT
-
 - Name: [C=CH, O=SwissSign AG, CN=SwissSign Gold CA - G2 [62DD0B...]](https://crt.sh?q=62DD0BE9B9F50A163EA0F8E75C053B1ECA57EA55C8688F647C6881F2C8357B95)
   - Fingerprint D8:C5:38:8A:B7:30:1B:1B:6E:D4:7A:E6:45:25:3A:6F:9F:1A:27:61
   - Serial: BB401C43F55E4FB0
   - Expires: Oct 25 08:30:35 2036 GMT
-
-- Name: [C=CH, O=SwissSign AG, CN=SwissSign Silver CA - G2 [BE6C4D...]](https://crt.sh?q=BE6C4DA2BBB9BA59B6F3939768374246C3C005993FA98F020D1DEDBED48A81D5)
-  - Fingerprint 9B:AA:E5:9F:56:EE:21:CB:43:5A:BE:25:93:DF:A7:F0:40:D1:1D:CB
-  - Serial: 4F1BD42F54BB2F4B
-  - Expires: Oct 25 08:32:46 2036 GMT
 
 - Name: [C=CH, O=WISeKey, OU=OISTE Foundation Endorsed, CN=OISTE WISeKey Global Root GB CA [6B9C08...]](https://crt.sh?q=6B9C08E86EB0F767CFAD65CD98B62149E5494A67F5845E7BD1ED019F27B86BD6)
   - Fingerprint 0F:F9:40:76:18:D3:D7:6A:4B:98:F0:A8:35:9E:0C:FD:27:AC:CC:ED
@@ -118,11 +103,6 @@ on https://crt.sh
   - Serial: 758DFD8BAE7C0700FAA925A7E1C7AD14
   - Expires: Mar 21 23:59:59 2046 GMT
 
-- Name: [C=GB, ST=Greater Manchester, L=Salford, O=COMODO CA Limited, CN=COMODO Certification Authority [0C2CD6...]](https://crt.sh?q=0C2CD63DF7806FA399EDE809116B575BF87989F06518F9808C860503178BAF66)
-  - Fingerprint 66:31:BF:9E:F7:4F:9E:B6:C9:D5:A6:0C:BA:6A:BE:D1:F7:BD:EF:7B
-  - Serial: 4E812D8A8265E00B02EE3E350246E53D
-  - Expires: Dec 31 23:59:59 2029 GMT
-
 - Name: [C=GB, ST=Greater Manchester, L=Salford, O=COMODO CA Limited, CN=COMODO ECC Certification Authority [179392...]](https://crt.sh?q=1793927A0614549789ADCE2F8F34F7F0B66D0F3AE3A3B84D21EC15DBBA4FADC7)
   - Fingerprint 9F:74:4E:9F:2B:4D:BA:EC:0F:31:2C:50:B6:56:3B:8E:2D:93:C3:11
   - Serial: 1F47AFAA62007050544C019E9B63992A
@@ -173,11 +153,6 @@ on https://crt.sh
   - Serial: D65D9BB378812EEB
   - Expires: Jan 18 05:15:28 2038 GMT
 
-- Name: [C=JP, O=SECOM Trust Systems CO.,LTD., OU=Security Communication EV RootCA1 [A22DBA...]](https://crt.sh?q=A22DBA681E97376E2D397D728AAE3A9B6296B9FDBA60BC2E11F647F2C675FB37)
-  - Fingerprint FE:B8:C4:32:DC:F9:76:9A:CE:AE:3D:D8:90:8F:FD:28:86:65:64:7D
-  - Serial: 00
-  - Expires: Jun  6 02:12:32 2037 GMT
-
 - Name: [C=JP, O=SECOM Trust Systems CO.,LTD., OU=Security Communication RootCA2 [513B2C...]](https://crt.sh?q=513B2CECB810D4CDE5DD85391ADFC6C2DD60D87BB736D2B521484AA47A0EBEF6)
   - Fingerprint 5F:3B:8C:F2:F8:10:B3:7D:78:B4:CE:EC:19:19:C3:73:34:B9:C7:74
   - Serial: 00
@@ -212,11 +187,6 @@ on https://crt.sh
   - Fingerprint 62:52:DC:40:F7:11:43:A2:2F:DE:9E:F7:34:8E:06:42:51:B1:81:18
   - Serial: 010020
   - Expires: Jun 11 10:46:39 2027 GMT
-
-- Name: [C=PL, O=Unizeto Technologies S.A., OU=Certum Certification Authority, CN=Certum Trusted Network CA 2 [B676F2...]](https://crt.sh?q=B676F2EDDAE8775CD36CB0F63CD1D4603961F49E6265BA013A2F0307B6D0B804)
-  - Fingerprint D3:DD:48:3E:2B:BF:4C:05:E8:AF:10:F5:FA:76:26:CF:D3:DC:30:92
-  - Serial: 21D6D04A4F250FC93237FCAA5E128DE9
-  - Expires: Oct  6 08:39:56 2046 GMT
 
 - Name: [C=PL, O=Unizeto Technologies S.A., OU=Certum Certification Authority, CN=Certum Trusted Network CA [5C5846...]](https://crt.sh?q=5C58468D55F58E497E743982D2B50010B6D165374ACF83A7D4A32DB768C4408E)
   - Fingerprint 07:E0:32:E0:20:B7:2C:3F:19:2F:06:28:A2:59:3A:19:A7:0F:06:9E
@@ -273,11 +243,6 @@ on https://crt.sh
   - Serial: 066C9FD7C1BB104C2943E5717B7B2CC81AC10E
   - Expires: May 26 00:00:00 2040 GMT
 
-- Name: [C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert Assured ID Root CA [3E9099...]](https://crt.sh?q=3E9099B5015E8F486C00BCEA9D111EE721FABA355A89BCF1DF69561E3DC6325C)
-  - Fingerprint 05:63:B8:63:0D:62:D7:5A:BB:C8:AB:1E:4B:DF:B5:A8:99:B2:4D:43
-  - Serial: 0CE7E0E517D846FE8FE560FC1BF03039
-  - Expires: Nov 10 00:00:00 2031 GMT
-
 - Name: [C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert Assured ID Root G2 [7D05EB...]](https://crt.sh?q=7D05EBB682339F8C9451EE094EEBFEFA7953A114EDB2F44949452FAB7D2FC185)
   - Fingerprint A1:4B:48:D9:43:EE:0A:0E:40:90:4F:3C:E0:A4:C0:91:93:51:5D:3F
   - Serial: 0B931C3AD63967EA6723BFC3AF9AF44B
@@ -323,34 +288,9 @@ on https://crt.sh
   - Serial: 08F9B478A8FA7EDA6A333789DE7CCF8A
   - Expires: Jan 14 23:59:59 2046 GMT
 
-- Name: [C=US, O=GeoTrust Inc., CN=GeoTrust Primary Certification Authority [37D510...]](https://crt.sh?q=37D51006C512EAAB626421F1EC8C92013FC5F82AE98EE533EB4619B8DEB4D06C)
-  - Fingerprint 32:3C:11:8E:1B:F7:B8:B6:52:54:E2:E2:10:0D:D6:02:90:37:F0:96
-  - Serial: 18ACB56AFD69B6153A636CAFDAFAC4A1
-  - Expires: Jul 16 23:59:59 2036 GMT
-
-- Name: [C=US, O=GeoTrust Inc., OU=(c) 2007 GeoTrust Inc. - For authorized use only, CN=GeoTrust Primary Certification Authority - G2 [5EDB7A...]](https://crt.sh?q=5EDB7AC43B82A06A8761E8D7BE4979EBF2611F7DD79BF91C1C6B566A219ED766)
-  - Fingerprint 8D:17:84:D5:37:F3:03:7D:EC:70:FE:57:8B:51:9A:99:E6:10:D7:B0
-  - Serial: 3CB2F4480A00E2FEEB243B5E603EC36B
-  - Expires: Jan 18 23:59:59 2038 GMT
-
-- Name: [C=US, O=GeoTrust Inc., OU=(c) 2008 GeoTrust Inc. - For authorized use only, CN=GeoTrust Primary Certification Authority - G3 [B478B8...]](https://crt.sh?q=B478B812250DF878635C2AA7EC7D155EAA625EE82916E2CD294361886CD1FBD4)
-  - Fingerprint 03:9E:ED:B8:0B:E7:A0:3C:69:53:89:3B:20:D2:D9:32:3A:4C:2A:FD
-  - Serial: 15AC6E9419B2794B41F627A9C3180F1F
-  - Expires: Dec  1 23:59:59 2037 GMT
-
 - Name: [C=US, O=Google Trust Services LLC, CN=GTS Root R1 [D94743...]](https://crt.sh?q=D947432ABDE7B7FA90FC2E6B59101B1280E0E1C7E4E40FA3C6887FFF57A7F4CF)
   - Fingerprint E5:8C:1C:C4:91:3B:38:63:4B:E9:10:6E:E3:AD:8E:6B:9D:D9:81:4A
   - Serial: 0203E5936F31B01349886BA217
-  - Expires: Jun 22 00:00:00 2036 GMT
-
-- Name: [C=US, O=Google Trust Services LLC, CN=GTS Root R2 [8D25CD...]](https://crt.sh?q=8D25CD97229DBF70356BDA4EB3CC734031E24CF00FAFCFD32DC76EB5841C7EA8)
-  - Fingerprint 9A:44:49:76:32:DB:DE:FA:D0:BC:FB:5A:7B:17:BD:9E:56:09:24:94
-  - Serial: 0203E5AEC58D04251AAB1125AA
-  - Expires: Jun 22 00:00:00 2036 GMT
-
-- Name: [C=US, O=Google Trust Services LLC, CN=GTS Root R3 [34D8A7...]](https://crt.sh?q=34D8A73EE208D9BCDB0D956520934B4E40E69482596E8B6F73C8426B010A6F48)
-  - Fingerprint ED:E5:71:80:2B:C8:92:B9:5B:83:3C:D2:32:68:3F:09:CD:A0:1E:46
-  - Serial: 0203E5B882EB20F825276D3D66
   - Expires: Jun 22 00:00:00 2036 GMT
 
 - Name: [C=US, O=Google Trust Services LLC, CN=GTS Root R4 [349DFA...]](https://crt.sh?q=349DFA4058C5E263123B398AE795573C4E1313C83FE68F93556CD5E8031B3C7D)
@@ -362,11 +302,6 @@ on https://crt.sh
   - Fingerprint DF:71:7E:AA:4A:D9:4E:C9:55:84:99:60:2D:48:DE:5F:BC:F0:3A:25
   - Serial: 0A0142800000014523C844B500000002
   - Expires: Jan 16 18:12:23 2034 GMT
-
-- Name: [C=US, O=IdenTrust, CN=IdenTrust Public Sector Root CA 1 [30D089...]](https://crt.sh?q=30D0895A9A448A262091635522D1F52010B5867ACAE12C78EF958FD4F4389F2F)
-  - Fingerprint BA:29:41:60:77:98:3F:F4:F3:EF:F2:31:05:3B:2E:EA:6D:4D:45:FD
-  - Serial: 0A0142800000014523CF467C00000002
-  - Expires: Jan 16 17:53:32 2034 GMT
 
 - Name: [C=US, O=Internet Security Research Group, CN=ISRG Root X1 [96BCEC...]](https://crt.sh?q=96BCEC06264976F37460779ACF28C5A7CFE8A3C0AAE11A8FFCEE05C0BDDF08C6)
   - Fingerprint CA:BD:2A:79:A1:07:6A:31:F2:1D:25:36:35:CB:03:9D:43:29:A5:E8
@@ -413,30 +348,15 @@ on https://crt.sh
   - Serial: 00
   - Expires: Jun 29 17:06:20 2034 GMT
 
-- Name: [C=US, O=VeriSign, Inc., OU=VeriSign Trust Network, OU=(c) 1999 VeriSign, Inc. - For authorized use only, CN=VeriSign Class 3 Public Primary Certification Authority - G3 [EB04CF...]](https://crt.sh?q=EB04CF5EB1F39AFA762F2BB120F296CBA520C1B97DB1589565B81CB9A17B7244)
-  - Fingerprint 13:2D:0D:45:53:4B:69:97:CD:B2:D5:C3:39:E2:55:76:60:9B:5C:C6
-  - Serial: 9B7E0649A33E62B9D5EE90487129EF57
-  - Expires: Jul 16 23:59:59 2036 GMT
-
 - Name: [C=US, O=VeriSign, Inc., OU=VeriSign Trust Network, OU=(c) 2006 VeriSign, Inc. - For authorized use only, CN=VeriSign Class 3 Public Primary Certification Authority - G5 [9ACFAB...]](https://crt.sh?q=9ACFAB7E43C8D880D06B262A94DEEEE4B4659989C3D0CAF19BAF6405E41AB7DF)
   - Fingerprint 4E:B6:D5:78:49:9B:1C:CF:5F:58:1E:AD:56:BE:3D:9B:67:44:A5:E5
   - Serial: 18DAD19E267DE8BB4A2158CDCC6B3B4A
   - Expires: Jul 16 23:59:59 2036 GMT
 
-- Name: [C=US, O=VeriSign, Inc., OU=VeriSign Trust Network, OU=(c) 2007 VeriSign, Inc. - For authorized use only, CN=VeriSign Class 3 Public Primary Certification Authority - G4 [69DDD7...]](https://crt.sh?q=69DDD7EA90BB57C93E135DC85EA6FCD5480B603239BDC454FC758B2A26CF7F79)
-  - Fingerprint 22:D5:D8:DF:8F:02:31:D1:8D:F7:9D:B7:CF:8A:2D:64:C9:3F:6C:3A
-  - Serial: 2F80FE238C0E220F486712289187ACB3
-  - Expires: Jan 18 23:59:59 2038 GMT
-
 - Name: [C=US, O=VeriSign, Inc., OU=VeriSign Trust Network, OU=(c) 2008 VeriSign, Inc. - For authorized use only, CN=VeriSign Universal Root Certification Authority [239956...]](https://crt.sh?q=2399561127A57125DE8CEFEA610DDF2FA078B5C8067F4E828290BFB860E84B3C)
   - Fingerprint 36:79:CA:35:66:87:72:30:4D:30:A5:FB:87:3B:0F:A7:7B:B7:0D:54
   - Serial: 401AC46421B31321030EBBE4121AC51D
   - Expires: Dec  1 23:59:59 2037 GMT
-
-- Name: [C=US, O=thawte, Inc., OU=(c) 2007 thawte, Inc. - For authorized use only, CN=thawte Primary Root CA - G2 [A4310D...]](https://crt.sh?q=A4310D50AF18A6447190372A86AFAF8B951FFB431D837F1E5688B45971ED1557)
-  - Fingerprint AA:DB:BC:22:23:8F:C4:01:A1:27:BB:38:DD:F4:1D:DB:08:9E:F0:12
-  - Serial: 35FC265CD9844FC93D263D579BAED756
-  - Expires: Jan 18 23:59:59 2038 GMT
 
 - Name: [C=US, O=thawte, Inc., OU=Certification Services Division, OU=(c) 2006 thawte, Inc. - For authorized use only, CN=thawte Primary Root CA [8D722F...]](https://crt.sh?q=8D722F81A9C113C0791DF136A2966DB26C950A971DB46B4199F4EA54B78BFB9F)
   - Fingerprint 91:C6:D6:EE:3E:8A:C8:63:84:E5:48:C2:99:29:5C:75:6C:81:7B:81
@@ -467,16 +387,6 @@ on https://crt.sh
   - Fingerprint 2F:8F:36:4F:E1:58:97:44:21:59:87:A5:2A:9A:D0:69:95:26:7F:B5
   - Serial: 05F70E86DA49F346352EBAB2
   - Expires: Aug 23 19:34:12 2042 GMT
-
-- Name: [C=US, ST=Illinois, L=Chicago, O=Trustwave Holdings, Inc., CN=Trustwave Global ECC P256 Certification Authority [945BBC...]](https://crt.sh?q=945BBC825EA554F489D1FD51A73DDF2EA624AC7019A05205225C22A78CCFA8B4)
-  - Fingerprint B4:90:82:DD:45:0C:BE:8B:5B:B1:66:D3:E2:A4:08:26:CD:ED:42:CF
-  - Serial: 0D6A5F083F285C3E5195DF5D
-  - Expires: Aug 23 19:35:10 2042 GMT
-
-- Name: [C=US, ST=Illinois, L=Chicago, O=Trustwave Holdings, Inc., CN=Trustwave Global ECC P384 Certification Authority [559038...]](https://crt.sh?q=55903859C8C0C3EBB8759ECE4E2557225FF5758BBD38EBD48276601E1BD58097)
-  - Fingerprint E7:F3:A3:C8:CF:6F:C3:04:2E:6D:0E:67:32:C5:9E:68:95:0D:5E:D2
-  - Serial: 08BD85976C9927A48068473B
-  - Expires: Aug 23 19:36:43 2042 GMT
 
 - Name: [C=US, ST=New Jersey, L=Jersey City, O=The USERTRUST Network, CN=USERTrust ECC Certification Authority [4FF460...]](https://crt.sh?q=4FF460D54B9C86DABFBCFC5712E0400D2BED3FBC4D4FBDAA86E06ADCD2A9AD7A)
   - Fingerprint D1:CB:CA:5D:B2:D5:2A:7F:69:3B:67:4D:E5:F0:5A:1D:0C:95:7D:F0
@@ -522,11 +432,6 @@ on https://crt.sh
   - Fingerprint 18:52:3B:0D:06:37:E4:D6:3A:DF:23:E4:98:FB:5B:16:FB:86:74:48
   - Serial: 53D5CFE619930BFB2B0512D8C22AA2A4
   - Expires: Apr 17 09:21:09 2041 GMT
-
-- Name: [OU=GlobalSign ECC Root CA - R4, O=GlobalSign, CN=GlobalSign [B085D7...]](https://crt.sh?q=B085D70B964F191A73E4AF0D54AE7A0E07AAFDAF9B71DD0862138AB7325A24A2)
-  - Fingerprint 6B:A0:B0:98:E1:71:EF:5A:AD:FE:48:15:80:77:10:F4:BD:6F:0B:28
-  - Serial: 0203E57EF53F93FDA50921B2A6
-  - Expires: Jan 19 03:14:07 2038 GMT
 
 - Name: [OU=GlobalSign ECC Root CA - R5, O=GlobalSign, CN=GlobalSign [179FBC...]](https://crt.sh?q=179FBC148A3DD00FD24EA13458CC43BFA7F59C8182D783A513F6EBEC100C8924)
   - Fingerprint 1F:24:C6:30:CD:A4:18:EF:20:69:FF:AD:4F:DD:5F:46:3A:1B:69:AA
